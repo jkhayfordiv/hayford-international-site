@@ -70,7 +70,7 @@ export const SITE_COPY = {
       ],
       trustTitle: 'Built for Institutional Procurement & Compliance',
       trustBody:
-        'Headquartered in Narita, Chiba, Hayford International GK supports university language departments, secondary schools, and educational publishers with transparent Japanese corporate governance and APPI-aligned data handling.',
+        'Based in the Greater Tokyo Area, Hayford International GK supports university language departments, secondary schools, and educational publishers with transparent Japanese corporate governance and APPI-aligned data handling.',
     },
     products: {
       title: 'Products & Services',
@@ -200,7 +200,7 @@ export const SITE_COPY = {
       ],
     },
     footer: {
-      tagline: 'EdTech Software & Academic Publishing — Narita, Chiba, Japan',
+      tagline: 'EdTech Software & Academic Publishing — Based in the Greater Tokyo Area',
       rights: 'Hayford International GK. All rights reserved.',
     },
   },
@@ -246,7 +246,7 @@ export const SITE_COPY = {
       ],
       trustTitle: '教育機関の調達基準・個人情報保護法に準拠',
       trustBody:
-        '千葉県成田市を拠点に、日本の大学・教育機関の調達要件、銀行取引審査、および改正個人情報保護法（APPI）に適合した透明性の高い法人運営とデータ管理体制を維持しています。',
+        '首都圏（東京圏）を拠点に、日本の大学・教育機関の調達要件、銀行取引審査、および改正個人情報保護法（APPI）に適合した透明性の高い法人運営とデータ管理体制を維持しています。',
     },
     products: {
       title: '事業内容・プロダクト',
@@ -376,7 +376,7 @@ export const SITE_COPY = {
       ],
     },
     footer: {
-      tagline: 'エドテック開発・学術出版 — 千葉県成田市',
+      tagline: 'エドテック開発・学術出版 — 東京圏（首都圏）拠点',
       rights: 'Hayford International GK. All rights reserved.',
     },
   },
