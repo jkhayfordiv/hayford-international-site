@@ -89,11 +89,11 @@ export function App() {
             }}
           >
             <img
-              src="/assets/hayford-lockup-horizontal-bilingual.svg"
+              src="/assets/hayford-lockup-horizontal.svg"
               alt={t.brandAlt}
               className="brand-logo"
-              width={250}
-              height={44}
+              width={320}
+              height={62}
             />
           </a>
 
@@ -331,8 +331,8 @@ export function App() {
                 src="/assets/hayford-lockup-horizontal-white.svg"
                 alt={t.brandAlt}
                 className="footer-logo"
-                width={200}
-                height={36}
+                width={250}
+                height={48}
               />
               <p className="footer-tagline">{t.footer.tagline}</p>
             </div>
