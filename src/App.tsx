@@ -131,26 +131,48 @@ export function App() {
         {page === 'home' && (
           <>
             <section className="hero">
-              <div className="container">
-                <span className="eyebrow">{t.home.eyebrow}</span>
-                <h1>{t.home.title}</h1>
-                <p className="lead">{t.home.lead}</p>
-                <div className="cta-row">
-                  <button
-                    type="button"
-                    className="btn-primary"
-                    onClick={() => navigate('products')}
-                  >
-                    {t.home.ctaPrimary}
-                  </button>
-                  <button
-                    type="button"
-                    className="btn-secondary"
-                    onClick={() => navigate('company')}
-                  >
-                    {t.home.ctaSecondary}
-                  </button>
+              <div className="container hero-grid">
+                <div>
+                  <span className="eyebrow">{t.home.eyebrow}</span>
+                  <h1>{t.home.title}</h1>
+                  <p className="lead">{t.home.lead}</p>
+                  <div className="cta-row">
+                    <button
+                      type="button"
+                      className="btn-primary"
+                      onClick={() => navigate('products')}
+                    >
+                      {t.home.ctaPrimary}
+                    </button>
+                    <button
+                      type="button"
+                      className="btn-secondary"
+                      onClick={() => navigate('company')}
+                    >
+                      {t.home.ctaSecondary}
+                    </button>
+                  </div>
                 </div>
+
+                <aside className="flagship-card" aria-label={t.home.flagship.name}>
+                  <span className="product-category">{t.home.flagship.badge}</span>
+                  <img
+                    src="/assets/myenghub-wordmark-horizontal.svg"
+                    alt={t.home.flagship.name}
+                    className="flagship-logo"
+                    width={240}
+                    height={52}
+                  />
+                  <p>{t.home.flagship.desc}</p>
+                  <a
+                    href="https://myenghub.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-secondary"
+                  >
+                    {t.home.flagship.cta} ↗
+                  </a>
+                </aside>
               </div>
             </section>
 
@@ -165,9 +187,18 @@ export function App() {
                 ))}
               </div>
 
-              <aside className="trust-banner">
-                <h2>{t.home.trustTitle}</h2>
-                <p>{t.home.trustBody}</p>
+              <aside className="trust-banner trust-banner--with-crest">
+                <img
+                  src="/assets/hayford-logo-primary.svg"
+                  alt=""
+                  className="trust-crest"
+                  width={48}
+                  height={48}
+                />
+                <div>
+                  <h2>{t.home.trustTitle}</h2>
+                  <p>{t.home.trustBody}</p>
+                </div>
               </aside>
             </section>
           </>
@@ -178,32 +209,49 @@ export function App() {
             <h1>{t.products.title}</h1>
             <p className="lead">{t.products.lead}</p>
             <div className="product-stack">
-              {t.products.items.map((item) => (
-                <article key={item.name} className="product-card">
-                  <div className="product-meta">
-                    <span className="product-category">{item.category}</span>
-                    {item.url ? (
-                      <a
-                        href={item.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="product-link"
-                      >
-                        {item.urlLabel} ↗
-                      </a>
-                    ) : (
-                      <span className="product-link">{item.urlLabel}</span>
+              {t.products.items.map((item) => {
+                const isFlagship = 'isFlagship' in item && item.isFlagship;
+                const logo = 'logo' in item ? item.logo : undefined;
+                const logoAlt = 'logoAlt' in item ? item.logoAlt : item.name;
+                return (
+                  <article
+                    key={item.name}
+                    className={`product-card${isFlagship ? ' product-card--flagship' : ''}`}
+                  >
+                    <div className="product-meta">
+                      <span className="product-category">{item.category}</span>
+                      {item.url ? (
+                        <a
+                          href={item.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="product-link"
+                        >
+                          {item.urlLabel} ↗
+                        </a>
+                      ) : (
+                        <span className="product-link">{item.urlLabel}</span>
+                      )}
+                    </div>
+                    {logo && (
+                      <img
+                        src={logo}
+                        alt={logoAlt}
+                        className="product-logo"
+                        width={220}
+                        height={48}
+                      />
                     )}
-                  </div>
-                  <h2>{item.name}</h2>
-                  <p>{item.summary}</p>
-                  <ul>
-                    {item.highlights.map((hl) => (
-                      <li key={hl}>{hl}</li>
-                    ))}
-                  </ul>
-                </article>
-              ))}
+                    <h2>{item.name}</h2>
+                    <p>{item.summary}</p>
+                    <ul>
+                      {item.highlights.map((hl) => (
+                        <li key={hl}>{hl}</li>
+                      ))}
+                    </ul>
+                  </article>
+                );
+              })}
             </div>
           </section>
         )}

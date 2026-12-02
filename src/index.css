@@ -185,7 +185,42 @@ main {
 .hero {
   background: linear-gradient(180deg, var(--bg-subtle) 0%, #ffffff 100%);
   border-bottom: 1px solid var(--border);
-  padding-block: 4.5rem 4rem;
+  padding-block: 4rem 3.75rem;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+  gap: 2.25rem;
+  align-items: center;
+}
+
+@media (max-width: 860px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.flagship-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--gold);
+  border-radius: 8px;
+  padding: 1.75rem;
+  box-shadow: 0 6px 24px rgba(18, 48, 79, 0.06);
+}
+
+.flagship-logo {
+  display: block;
+  height: 48px;
+  width: auto;
+  margin-block: 0.9rem 0.85rem;
+}
+
+.flagship-card p {
+  margin: 0 0 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
 }
 
 .eyebrow {
@@ -321,6 +356,18 @@ h1 {
   color: var(--text-muted);
 }
 
+.trust-banner--with-crest {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.15rem;
+}
+
+.trust-crest {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+}
+
 /* Products */
 .product-stack {
   display: grid;
@@ -332,6 +379,18 @@ h1 {
   border-radius: 8px;
   padding: 2rem;
   background: var(--surface);
+}
+
+.product-card--flagship {
+  border-color: var(--gold);
+  box-shadow: 0 4px 20px rgba(18, 48, 79, 0.05);
+}
+
+.product-logo {
+  display: block;
+  height: 44px;
+  width: auto;
+  margin-block: 0.5rem 0.9rem;
 }
 
 .product-meta {

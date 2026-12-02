@@ -47,11 +47,17 @@ export const SITE_COPY = {
       lead: 'Hayford International GK designs, publishes, and operates cloud learning platforms, mobile study applications, and university-grade academic textbooks for schools and higher-education institutions.',
       ctaPrimary: 'Explore Products & Services',
       ctaSecondary: 'Company Profile',
+      flagship: {
+        badge: 'Flagship Platform',
+        name: 'My English Hub',
+        desc: 'Our primary multi-tenant AI-assisted LMS for university EAP/ESL departments and institutional language programs.',
+        cta: 'Visit myenghub.com',
+      },
       pillarsTitle: 'Core Capabilities',
       pillars: [
         {
-          title: 'Multi-Tenant Cloud LMS',
-          desc: 'Institution-scoped learning management, longitudinal student error analytics, and AI-assisted instructional workflows built for EAP and ESL programs.',
+          title: 'Multi-Tenant Cloud LMS (My English Hub)',
+          desc: 'Institution-scoped learning management at myenghub.com, with longitudinal student error analytics and AI-assisted instructional workflows built for EAP and ESL programs.',
         },
         {
           title: 'Mobile Learning Apps',
@@ -71,8 +77,11 @@ export const SITE_COPY = {
       lead: 'Integrated software platforms and academic publications developed and operated by Hayford International GK.',
       items: [
         {
-          category: 'Cloud LMS Platform',
+          category: 'Flagship Cloud LMS Platform',
           name: 'My English Hub',
+          logo: '/assets/myenghub-wordmark-horizontal.svg',
+          logoAlt: 'My English Hub',
+          isFlagship: true,
           url: 'https://myenghub.com',
           urlLabel: 'myenghub.com',
           summary:
@@ -214,11 +223,17 @@ export const SITE_COPY = {
       lead: '合同会社ヘイフォード・インターナショナル（Hayford International GK）は、大学・高等学校等の教育機関向けに、クラウド型学習管理システム、モバイル学習アプリ、および学術英語教科書を開発・提供しています。',
       ctaPrimary: '事業内容・プロダクトを見る',
       ctaSecondary: '会社概要',
+      flagship: {
+        badge: '主力プラットフォーム',
+        name: 'My English Hub',
+        desc: '大学EAP・ESL部門および教育機関向けに開発した、AI支援機能付きマルチテナント型クラウドLMSです。',
+        cta: 'myenghub.com を見る',
+      },
       pillarsTitle: '主な事業領域',
       pillars: [
         {
-          title: 'マルチテナント型クラウドLMS',
-          desc: 'EAP（学術英語）・ESL教育に特化した、教育機関単位の学習管理、自動エラー分析、AI教員支援ワークフローを提供します。',
+          title: 'マルチテナント型クラウドLMS（My English Hub）',
+          desc: 'myenghub.com にて展開する教育機関単位の学習管理、自動エラー分析、AI教員支援ワークフローを提供します。',
         },
         {
           title: 'モバイル学習アプリケーション',
@@ -238,8 +253,11 @@ export const SITE_COPY = {
       lead: '合同会社ヘイフォード・インターナショナルが企画・開発・運営するソフトウェアおよび出版物の一覧です。',
       items: [
         {
-          category: 'クラウドLMSプラットフォーム',
+          category: '主力クラウドLMSプラットフォーム',
           name: 'My English Hub',
+          logo: '/assets/myenghub-wordmark-horizontal.svg',
+          logoAlt: 'My English Hub',
+          isFlagship: true,
           url: 'https://myenghub.com',
           urlLabel: 'myenghub.com',
           summary:
