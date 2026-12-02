@@ -9,7 +9,6 @@ export const PENDING_INCORPORATION = true;
 
 export const COMPANY_FACTS = {
   email: 'info@hayfordinternational.com',
-  capital: '¥200,000',
   en: {
     name: 'Hayford International GK',
     statusNote: 'Pending Incorporation (設立準備中)',
@@ -120,7 +119,6 @@ export const SITE_COPY = {
         status: 'Registration Status',
         members: 'Managing Members',
         address: 'Head Office',
-        capital: 'Capital',
         activities: 'Business Activities',
         email: 'Contact Email',
       },
@@ -288,7 +286,6 @@ export const SITE_COPY = {
         status: '設立状況',
         members: '代表社員',
         address: '本店所在地',
-        capital: '資本金',
         activities: '事業内容',
         email: '連絡先メールアドレス',
       },

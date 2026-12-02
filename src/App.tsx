@@ -234,10 +234,6 @@ export function App() {
                     <td>{facts.address}</td>
                   </tr>
                   <tr>
-                    <th scope="row">{t.company.labels.capital}</th>
-                    <td>{COMPANY_FACTS.capital}</td>
-                  </tr>
-                  <tr>
                     <th scope="row">{t.company.labels.activities}</th>
                     <td>{facts.activities}</td>
                   </tr>
